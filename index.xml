@@ -115,10 +115,10 @@ Sciences</institution>
 <corresp id="cor-1">isaac-t-petersen@uiowa.edu</corresp>
 </author-notes>
 
-<pub-date date-type="pub" publication-format="electronic" iso-8601-date="2026-11-24">
+<pub-date date-type="pub" publication-format="electronic" iso-8601-date="2026-12-01">
 <year>2026</year>
-<month>11</month>
-<day>24</day>
+<month>12</month>
+<day>1</day>
 </pub-date>
 
 
@@ -1052,6 +1052,8 @@ academic and cognitive skills across lengthy developmental periods.</p>
       et al. 2026</xref>), internalizing problems
       (<xref alt="Harris et al. 2025" rid="ref-Harris2025" ref-type="bibr">Harris
       et al. 2025</xref>;
+      <xref alt="Lee et al. in press" rid="ref-LeeInPress" ref-type="bibr">Lee
+      et al. in press</xref>;
       <xref alt="Petersen et al. 2018" rid="ref-Petersen2018" ref-type="bibr">Petersen
       et al. 2018</xref>,
       <xref alt="2026" rid="ref-Petersen2026a" ref-type="bibr">2026</xref>;
@@ -1781,8 +1783,10 @@ academic and cognitive skills across lengthy developmental periods.</p>
       <title>Item Response Theory</title>
       <p>IRT can also be used to link scores across different measures
       (<xref alt="Kolen and Brennan 2014" rid="ref-Kolen2014" ref-type="bibr">Kolen
-      and Brennan 2014</xref>). The IRT approach to developmental
-      scaling is depicted in
+      and Brennan 2014</xref>;
+      <xref alt="Lee et al. in press" rid="ref-LeeInPress" ref-type="bibr">Lee
+      et al. in press</xref>). The IRT approach to developmental scaling
+      is depicted in
       <xref alt="Figure 9" rid="fig-linking">Figure 9</xref>. The IRT
       approach to developmental scaling identifies scaling parameters
       that minimize the differences in the probability of a person
@@ -5285,6 +5289,19 @@ academic and cognitive skills across lengthy developmental periods.</p>
       <pub-id pub-id-type="doi">10.1080/10705511.2021.1936535</pub-id>
       <fpage>86</fpage>
       <lpage>100</lpage>
+    </element-citation>
+  </ref>
+  <ref id="ref-LeeInPress">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Lee</surname><given-names>Sooyong</given-names></name>
+        <name><surname>Lee</surname><given-names>Myoungsung</given-names></name>
+        <name><surname>Hong</surname><given-names>Sehee</given-names></name>
+      </person-group>
+      <article-title>Using vertical scaled factor scores for second-order latent growth curve modeling</article-title>
+      <source>Structural Equation Modeling: A Multidisciplinary Journal</source>
+      <uri>https://doi.org/10.1080/10705511.2026.2711000</uri>
+      <pub-id pub-id-type="doi">10.1080/10705511.2026.2711000</pub-id>
     </element-citation>
   </ref>
 </ref-list>
