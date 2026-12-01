@@ -593,7 +593,7 @@ For examples of studies applying various linking methods to academic and cogniti
 The same general methods are also used to place people's scores on the same scale for standardized tests like the ACT, SAT, GRE, MCAT, LSAT, etc., despite respondents receiving different item content.
 
 However, the use of linking methods is rare in studies of social and behavioral development broadly and psychopathology specifically.
-For studies that have applied such methods in studying social and behavioral development, see studies on self-concept [@Hancock2008], neuroticism [@Lai2023], self-regulation [@Hosch2022], underactivity/overactivity [and their subdimensions\; @McDermott2013], thought-disordered problems [@Petersen2026a], internalizing problems [@Harris2025; @Petersen2018; @Petersen2026a; @Tyrell2019], and externalizing problems [@ChenMBR; @ChenPM; @Harris2025; @Petersen2021b; @Petersen2022; @Petersen2026a].
+For studies that have applied such methods in studying social and behavioral development, see studies on self-concept [@Hancock2008], neuroticism [@Lai2023], self-regulation [@Hosch2022], underactivity/overactivity [and their subdimensions\; @McDermott2013], thought-disordered problems [@Petersen2026a], internalizing problems [@Harris2025; @LeeInPress; @Petersen2018; @Petersen2026a; @Tyrell2019], and externalizing problems [@ChenMBR; @ChenPM; @Harris2025; @Petersen2021b; @Petersen2022; @Petersen2026a].
 And even fewer of these studies accounted for heterotypic continuity by using different measures across ages [@ChenPM; @Hancock2008; @Harris2025; @Hosch2022; @Petersen2018; @Petersen2022; @Petersen2026a; @Tyrell2019].
 
 A failure to apply linking methods has consistently been shown to yield less accurate trajectories—at the person and group level [@ChenMBR; @Petersen2018; @Petersen2021a; @Petersen2026a].
@@ -784,7 +784,7 @@ Using a simulation, Chen and Bauer [-@ChenMBR] found that MNLFA estimated change
 
 ### Item Response Theory
 
-IRT can also be used to link scores across different measures [@Kolen2014].
+IRT can also be used to link scores across different measures [@Kolen2014; @LeeInPress].
 The IRT approach to developmental scaling is depicted in @fig-linking.<!-- CONCURRENT VS SEPARATE CALIBRATION -->
 The IRT approach to developmental scaling identifies scaling parameters that minimize the differences in the probability of a person endorsing the age-common items across two measures, at a given construct level.
 That is, IRT links measures' scales based on the difficulty and discrimination of the age-common items.
