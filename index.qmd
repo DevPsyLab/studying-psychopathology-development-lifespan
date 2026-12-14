@@ -638,7 +638,7 @@ In addition, many measures focus on extreme or clinical-range behaviors; scores 
 Considerable evidence indicates that externalizing problems [and psychopathology, more generally\; @Haslam2012; @Haslam2020; @Kotov2017; @Krueger2002; @Krueger2011; @Krueger2016; @Markon2011; @Wright2013] and their trajectories [@Burt2012; @Fairchild2013; @Walters2011; @Walters2012; @Walters2013; @Walters2015] and risk factors [@Walters2014] are best conceptualized dimensionally [or multi-dimensionally\; @Bolhuis2017; @Wakschlag2014], not categorically [@Barry2013; @Coghill2012; @Forbes2016; @Kliem2018; @Kliem2022; @Krueger2004; @Krueger2005; @Krueger2007; @Krueger2021; @Markon2005; @Sellbom2016; @Walton2011].
 Thus, the existing measures are impoverished for studying the full range of individual differences on the externalizing spectrum, which prevents subthreshold children who are at risk for impairment from being identified.
 Better identification of subthreshold externalizing is critical, in both research and practice, for identifying at-risk individuals in the early stage of psychopathology.
-As noted by Pavlovich et al. [-@Pavlovich2026, p. 1], "These findings...highlight the need for measures explicitly developed and validated for dimensional psychopathology in population-scale research.".
+As noted by Pavlovich et al. [-@Pavlovich2026, p. 1], "These findings...highlight the need for measures explicitly developed and validated for dimensional psychopathology in population-scale research."
 
 To provide better phenotypic resolution, and to better identify biological processes underlying psychopathology, @Tiego2023 argue for including content covering the full range, including items assessing the adaptive end of the continuum.
 Doing so would help move the field away from a focus of symptoms (and absence of symptoms) and toward consideration of the full range of functioning, including thriving.
@@ -1019,6 +1019,8 @@ We introduce a developmental scaling framework to help address these challenges.
 Addressing these challenges will allow charting individuals' trajectories of psychopathology across the lifespan and identifying risk and protective factors that influence their developmental courses.
 Doing so is critical for understanding how psychopathology develops, when to intervene, and how to most effectively prevent psychopathology.
 Although this paper focuses on development of psychopathology, the principles discussed likely apply to many other developmental domains.
+
+\pagebreak
 
 # References
 
