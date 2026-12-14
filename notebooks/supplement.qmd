@@ -14,6 +14,11 @@ format:
     error: true
     embed-resources: true
     self-contained-math: true
+  apaquarto-docx:
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    number-depth: 4
 ---
 
 # Supplementary Appendix S1: Longitudinal Studies of Externalizing Behavior {#sec-longitudinalExternalizingStudies}
