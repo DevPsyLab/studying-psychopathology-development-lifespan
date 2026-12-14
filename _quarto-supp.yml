@@ -17,6 +17,14 @@ format:
     toc-depth: 4
     number-sections: false
     number-depth: 4
+  apaquarto-pdf:
+    documentmode: man
+    pdf-standard: ua-2
+    keep-tex: true
+    toc: true
+    toc-depth: 4
+    number-sections: false
+    number-depth: 4
 
 execute:
   freeze: auto

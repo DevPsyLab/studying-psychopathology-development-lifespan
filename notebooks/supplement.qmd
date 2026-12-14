@@ -19,11 +19,22 @@ format:
     toc-depth: 4
     number-sections: false
     number-depth: 4
+  apaquarto-pdf:
+    documentmode: man
+    pdf-standard: ua-2
+    keep-tex: true
+    toc: true
+    toc-depth: 4
+    number-sections: false
+    number-depth: 4
 ---
 
 <!--
 Use the following code to render the supplement to Word:
 quarto render "notebooks/supplement.qmd" --to apaquarto-docx --profile supp
+
+Use the following code to render the supplement to PDF:
+quarto render "notebooks/supplement.qmd" --to apaquarto-pdf --profile supp
 -->
 
 # Supplementary Appendix S1: Longitudinal Studies of Externalizing Behavior {#sec-longitudinalExternalizingStudies}
