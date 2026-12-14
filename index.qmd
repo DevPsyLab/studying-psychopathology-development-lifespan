@@ -157,7 +157,7 @@ citation:
 
 When entrenched, psychopathology is costly and difficult to treat [@Insel2008; @Wakschlag2019].
 Understanding its developmental origins is therefore crucial for preventing later, more severe psychopathology.
-Developmental science seeks to build a bridge across the lifespan—from infancy to older adulthood—and not just transitory periods in people's lives.
+Developmental science seeks to build a bridge across the lifespan—from infancy to older adulthood—rather than just examining transitory periods in people's lives.
 However, the field has not adequately studied individuals' development of psychopathology across the lifespan; instead, the field has taken a piecewise approach to development that focuses on narrower age ranges.
 The focus on narrow age ranges restricts our ability to understand development across important transitions, such as puberty, school entry, and entry into parenthood, which in turn limits our understanding of lifespan development and the origins of psychopathology.
 In this paper, we describe reasons—beyond logistical challenges of time and money—why this is the case, and we propose solutions to these challenges by introducing a developmental scaling framework for psychopathology.
@@ -435,7 +435,7 @@ In particular, Patterson [-@Patterson1993] noted that some externalizing behavio
 Moffitt [-@Moffitt1993, p. 679] noted that externalizing behaviors may manifest as "biting and hitting at age 4, shoplifting and truancy at age 10, selling drugs and stealing cars at age 16, robbery and rape at age 22, and fraud and child abuse at age 30", and that the prognosis for individuals who engage in externalizing behavior throughout the life-course includes "drug and alcohol addiction; unsatisfactory employment; unpaid debts; homelessness; drunk driving; violent assault; multiple and unstable relationships; spouse battery; abandoned, neglected, or abused children; and psychiatric illness".
 
 In general, externalizing behaviors are often expressed as overt acts in early childhood, such as physical aggression and temper tantrums; whereas externalizing behaviors are more often expressed later in development as covert and indirect or relational forms of aggression, rule breaking, and substance use [@Miller2009; @Petersen2026a].
-These age-differing behaviors show strong stability of individual differences, indicating a consistent underlying construct [@Moffitt1993; @Patterson1993].
+These age-differing behaviors show strong stability of individual differences, suggesting a consistent underlying construct [@Moffitt1993; @Patterson1993].
 As depicted in @fig-absoluteFrequencyByAge, different externalizing behaviors are most common at different developmental periods—even into adulthood, consistent with the notion that externalizing behavior demonstrates heterotypic continuity.
 In accordance with the Developmental Issues Framework [@Sroufe2016], the changing expression of externalizing behavior likely reflects a combination of time-varying genetic and environmental factors, such as school entry transition, in combination with varying developmental tasks, different opportunities, and greater experience-dependent capacity [@Petersen2020].
 These factors likely interact to produce individual differences in heterotypic continuity of relevance to developmental psychopathology, such as earlier emergence of alcohol consumption [@Aiken2018].
@@ -475,7 +475,7 @@ Moreover, where such theories do indicate changes in behavioral manifestation ac
 ### Lack of a Developmental Perspective
 
 Diagnostic and taxonomic systems do not define psychopathology constructs from a developmental perspective.
-The diagnostic systems, including the Diagnostic and Statistical Manual of Mental Disorders [DSM-5-TR\; @APA2022] and the International Classification of Diseases [ICD-11\; @WHO2022], specify various externalizing-related disorders, including attention-deficit/hyperactivity disorder (ADHD), oppositional defiant disorder (ODD), conduct disorder (CD), and antisocial personality disorder (ASPD).
+The diagnostic systems, including the Diagnostic and Statistical Manual of Mental Disorders [DSM-5-TR\; @APA2022] and the International Classification of Diseases [ICD-11\; @WHO2019], specify various externalizing-related disorders, including attention-deficit/hyperactivity disorder (ADHD), oppositional defiant disorder (ODD), conduct disorder (CD), and antisocial personality disorder (ASPD).
 Among externalizing-related disorders—with few exceptions[^dsmFootnote1]—the diagnostic criteria do not differ across development, even though diagnostic manuals acknowledge that developmental factors impact symptom presentation (see [Supplementary Appendix S2](notebooks/supplement.qmd#sec-dsmDevelopmentalFactors)).
 In addition to diagnostic systems, emerging taxonomies and frameworks of psychopathology—including the hierarchical taxonomy of psychopathology (HiTOP) and research domain criteria (RDoC)—do not incorporate a developmental perspective [@Tackett2022].
 
@@ -569,7 +569,7 @@ There are many measures designed to assess externalizing problems—we have iden
 However, none of the measures uses scoring systems to link scores across ages.
 Thus, no existing measures account for heterotypic continuity and have scoring systems that can be used to study individuals' absolute change (i.e., development) over a wide age range.
 
-In some cases, mean scores and proportion of maximum scores have been used to account for the age-differing measures having different numbers of items [@Owens2003; @Petersen2015; @SacuInPress].
+In some cases, mean scores and proportion of maximum scores have been used to account for the age-differing measures having different numbers of items [@Owens2003; @Petersen2015; @Sacu2026].
 However, such approaches assume that the age-differing measures have the same overall functioning in terms of difficulty and discrimination (described later), which is unlikely.
 
 Age norms and standardized scores (e.g., *T*- or *z*-scores) have also been used to study development of externalizing problems [@Bista2025; @Korhonen2018].
@@ -593,10 +593,10 @@ For examples of studies applying various linking methods to academic and cogniti
 The same general methods are also used to place people's scores on the same scale for standardized tests like the ACT, SAT, GRE, MCAT, LSAT, etc., despite respondents receiving different item content.
 
 However, the use of linking methods is rare in studies of social and behavioral development broadly and psychopathology specifically.
-For studies that have applied such methods in studying social and behavioral development, see studies on self-concept [@Hancock2008], neuroticism [@Lai2023], self-regulation [@Hosch2022], underactivity/overactivity [and their subdimensions\; @McDermott2013], thought-disordered problems [@Petersen2026a], internalizing problems [@Harris2025; @LeeInPress; @Petersen2018; @Petersen2026a; @Tyrell2019], and externalizing problems [@ChenMBR; @ChenPM; @Harris2025; @Petersen2021b; @Petersen2022; @Petersen2026a].
+For studies that have applied such methods in studying social and behavioral development, see studies on self-concept [@Hancock2008], neuroticism [@Lai2023], self-regulation [@Hosch2022], underactivity/overactivity [and their subdimensions\; @McDermott2013], thought-disordered problems [@Petersen2026a], internalizing problems [@Harris2025; @LeeInPress; @Petersen2018; @Petersen2026a; @Tyrell2019], and externalizing problems [@Chen2026; @ChenPM; @Harris2025; @Petersen2021b; @Petersen2022; @Petersen2026a].
 And even fewer of these studies accounted for heterotypic continuity by using different measures across ages [@ChenPM; @Hancock2008; @Harris2025; @Hosch2022; @Petersen2018; @Petersen2022; @Petersen2026a; @Tyrell2019].
 
-A failure to apply linking methods has consistently been shown to yield less accurate trajectories—at the person and group level [@ChenMBR; @Petersen2018; @Petersen2021a; @Petersen2026a].
+A failure to apply linking methods has consistently been shown to yield less accurate trajectories—at the person and group level [@Chen2026; @Petersen2018; @Petersen2021a; @Petersen2026a].
 Thus, it is imperative that studies link scores across age-differing measures of psychopathology.
 However, psychopathology assessments do not include scoring tools for linking scores across age- (or rater-) differing versions.
 The lack of scoring tools that link scores from age-differing psychopathology assessments leads researchers to restrict the age range of study.
@@ -772,15 +772,15 @@ Unlike the partial factorial invariance method, the alignment method does not re
 
 ### Moderated Nonlinear Factor Analysis
 
-MNLFA [@Bauer2017] has also been used to link scores across different measures [@Curran2014], including across ages [@ChenPM; @ChenMBR; @Student2025].
+MNLFA [@Bauer2017] has also been used to link scores across different measures [@Curran2014], including across ages [@ChenPM; @Chen2026; @Student2025].
 Unlike the partial factorial invariance approach, MNLFA represents the measurement model in continuous time (rather than discrete time).
 MNLFA allows simultaneous estimation of growth functions while estimating and accounting for DIF effects.
 It allows estimating DIF as a function of time and as a function of multiple variables, including categorical and continuous variables.
 Bayesian approaches can be used to apply MNLFA.
-A key benefit of Bayesian approaches is the use of regularizing priors that allow estimating the model without having to identify noninvariant/DIF items and anchor items in advance [@ChenPM; @ChenMBR].
+A key benefit of Bayesian approaches is the use of regularizing priors that allow estimating the model without having to identify noninvariant/DIF items and anchor items in advance [@ChenPM; @Chen2026].
 Using regularization, unimportant DIF effects are shrunken toward zero—while retaining larger DIF effects—thus identifying potential anchor items without having to specify them in advance [@ChenPM].
 In addition, Bayesian approaches are often better suited to handling small sample sizes and data with sparse responses [@ChenPM].
-Using a simulation, Chen and Bauer [-@ChenMBR] found that MNLFA estimated change more accurately than traditional first- or second-order growth curve models.
+Using a simulation, Chen and Bauer [-@Chen2026] found that MNLFA estimated change more accurately than traditional first- or second-order growth curve models.
 
 ### Item Response Theory
 
@@ -835,7 +835,7 @@ In general, the inference of change is strengthened to the extent that: (a) the 
 
 ### Retest and Practice Effects
 
-Retest effects (including but not limited to practicing effects) occur to the extent that a person's score changes due to repeated assessment rather than due to changes in their construct level.
+Retest effects (including but not limited to practice effects) occur to the extent that a person's score changes due to repeated assessment rather than due to changes in their construct level.
 For instance, if researchers intend to study people's intelligence across development and they use the same measure and stimuli at each measurement occasion, it is possible that people may perform better over time because they are learning the task and thus improving their score—even if their intelligence has not changed.
 In a longitudinal study of externalizing problems using repeated surveys, retest effects might be most likely to be detected in the form of decreases for a person across ages, which may reflect fatigue in reporting [@Averdijk2014].
 Lower ratings for an individual across time may be especially likely if the surveys include branching logic such that the respondent learns that additional items appear whenever they endorse an item (and that those additional items would not have appeared had they not endorsed the item).
@@ -912,7 +912,7 @@ Moreover, there is an entire set of analytic approaches, known as age-period-coh
 ### Measurement Error
 
 Measurement error is another potential confound of change that can make it look like change has occurred when, in reality, change has not occurred.
-Consider the difference between scores at two measurement occasions, a so called "difference score," which is a common way of examining change.
+Consider the difference between scores at two measurement occasions, a so-called "difference score," which is a common way of examining change.
 Difference scores are notoriously unreliable.
 Difference scores tend to be lower in reliability than each of the indices that comprise it, especially when the two indices are correlated, because differences depend on the reliability of both indices in the subtraction [@Revelle2019].
 To be reliable, difference scores require high reliability of the individual indices compared to the correlation between them.
@@ -951,8 +951,8 @@ Next, we describe longitudinal factorial invariance as a way to evaluate—and a
 
 Traditionally, it had been considered necessary to establish factorial invariance[^invarianceFootnote] of measure(s) across time—that is, the measure(s) assess the construct in the same way across time—to study individuals' change in those constructs [@Widaman2010].
 As described earlier, a goal of longitudinal factorial invariance is to increase confidence that the latent factor at multiple timepoints is on the same scale so that meaningful changes in people's level can be observed. 
-It had been considered necessary to establish at least strong factorial invariance—i.e., invariance of intercepts and factor loadings in factor analysis, or invariance of difficulty and discrimination in item response theory.
-Otherwise, a researcher may wrongly conclude that levels in the construct change over time when the apparent changes in the observed scores (and the latent variables) are driven by noninvariant loadings and/or intercepts for one or more items [@Lai2023].
+To estimate people's changes in level on a construct, it had been considered necessary to establish at least strong factorial invariance—i.e., invariance of intercepts and factor loadings in factor analysis, or invariance of difficulty and discrimination in item response theory.
+Otherwise, a researcher may wrongly conclude that people's levels in the construct change over time when the apparent changes in the observed scores (and the latent variables) are driven by noninvariant loadings and/or intercepts for one or more items [@Lai2023].
 However, it is now understood that violations of longitudinal factorial invariance do not mean that questions of change cannot be answered [@Lai2023].
 Strong factorial invariance frequently does not hold, so in such situations, it may be necessary to find ways to accommodate or adjust for noninvariance [@Lai2023].
 
@@ -983,7 +983,7 @@ Approximate factorial invariance is more accurate than full or partial factorial
 Approximate factorial invariance has also been applied in the longitudinal context [e.g., @Seddig2018; @Winter2020].
 Robitzsch and Lüdtke [-@Robitzsch2023, p. 859] argue that establishing factorial invariance is neither necessary nor sufficient for comparing latent means, and they note that "there is no support for preferring the partial invariance approach over competing approaches, such as invariance alignment, robust linking, or Bayesian approximate invariance."
 
-[^invarianceFootnote]: Factorial invariance is also called factorial invariance.
+[^invarianceFootnote]: Factorial invariance is also called measurement invariance.
 In this context, we prefer the term "factorial invariance" because, as described, the actual measures used may differ across time.
 
 ## Integration Across Multiple Sources
