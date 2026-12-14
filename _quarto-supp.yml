@@ -1,0 +1,23 @@
+project:
+  type: default
+
+manuscript:
+  code-links: repo
+
+lang: en-US
+bibliography: references.bib
+
+filters:
+  - quarto
+  - apanote
+
+format:
+  apaquarto-docx:
+    toc: true
+    toc-depth: 4
+    number-sections: false
+    number-depth: 4
+
+execute:
+  freeze: auto
+  error: true

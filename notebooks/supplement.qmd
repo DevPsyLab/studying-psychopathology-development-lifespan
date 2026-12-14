@@ -17,9 +17,14 @@ format:
   apaquarto-docx:
     toc: true
     toc-depth: 4
-    number-sections: true
+    number-sections: false
     number-depth: 4
 ---
+
+<!--
+Use the following code to render the supplement to Word:
+quarto render "notebooks/supplement.qmd" --to apaquarto-docx --profile supp
+-->
 
 # Supplementary Appendix S1: Longitudinal Studies of Externalizing Behavior {#sec-longitudinalExternalizingStudies}
 
@@ -35,6 +40,8 @@ Studies have also examined trajectories of delinquency from ages 7–19 with 13 
 Demonstrating an analytic method (moderated nonlinear factor analysis) to link scores across measures onto the same scale, Chen and Bauer examined trajectories of delinquency from ages 12–26 with 3 measurement occasions in the National Longitudinal Study of Adolescent to Adult Health [Add Health\; -@ChenPM], and examined trajectories of externalizing behavior from ages 5–12 with 3 measurement occasions in the National Longitudinal Survey of Youth 1979 Child and Young Adult [NLSCYA\; -@ChenMBR].
 In addition, studies have examined trajectories of emotional and behavioral dysregulation (encompassing externalizing problems and emotional symptoms) from ages 3–17 with 6 measurement occasions [UK Millennium Cohort Study\; @Zhai2026].
 Studies have also leveraged registry data to examine trajectories of offending from ages 8–61 [@LeBlanc2021], from ages 10–61 [Cambridge Study in Delinquent Development\; @Farrington2023], and from ages 9–64 [Stockholm Metropolitan Study\; @Sivertsson2024].
+
+\pagebreak
 
 # Supplementary Appendix S2: Ways the DSM Acknowledges Developmental Factors in Symptom Presentation {#sec-dsmDevelopmentalFactors}
 
@@ -61,6 +68,8 @@ In addition, some disorders require that some symptoms onset before or after a p
 For instance, in the diagnosis of ADHD, several symptoms must be present prior to age 12.
 In the diagnosis of CD, the symptoms "often stays out at night despite parental prohibitions" and "is often truant from school" must begin before age 13 (p. 531).
 In the diagnosis of antisocial personality disorder (ASPD), symptoms must be persistent since age 15 but have onset prior to age 15.
+
+\pagebreak
 
 # References
 
