@@ -2,7 +2,7 @@
 # Visit https://citation-file-format.github.io/cff-initializer-javascript/ to generate yours today!
 
 cff-version: 1.2.0
-title: 'Data and Analysis Code for [Article Title]'
+title: 'Data and Analysis Code for Article, "Studying Development of Psychopathology Across the Lifespan"'
 message: >-
   If you use the data or analysis code, please cite it as
   below.
@@ -13,6 +13,16 @@ authors:
     email: isaac-t-petersen@uiowa.edu
     affiliation: University of Iowa
     orcid: 'https://orcid.org/0000-0003-3072-6673'
+  - given-names: Zachary
+    family-names: Demko
+    email: zachary-demko@uiowa.edu
+    affiliation: University of Iowa
+    orcid: 'https://orcid.org/0000-0002-5717-6205'
+  - given-names: Megan
+    family-names: Schumer
+    email: megan-schumer@uiowa.edu
+    affiliation: University of Iowa
+    orcid: 'https://orcid.org/0009-0009-5488-6541'
 #identifiers:
 #  - type: doi
 #    value: 10.5281/zenodo.22967623
@@ -23,7 +33,9 @@ abstract: >-
   associated with the article, "Studying Development of
   Psychopathology Across the Lifespan".
 keywords:
-  - keyword1
-  - keyword2
-  - keyword3
+  - psychopathology
+  - lifespan development
+  - longitudinal trajectories
+  - heterotypic continuity
+  - externalizing behavior problems
 license: CC-BY-4.0
