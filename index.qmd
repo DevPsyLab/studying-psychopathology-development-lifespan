@@ -330,6 +330,7 @@ Studies shown entirely with dotted lines assessed their full age range cross-sec
 A star at age 0 represents that participants were enrolled before birth and the study included prenatal assessments.
 Ages spanned reflect ages when assessments were collected directly from participants; ages spanned do not include links to registry data (e.g., birth records, offending records).
 Age was truncated at 100; thus, age 100 indicates that participants were followed into their 90s (or until death).
+The figure was created using data and code from @PetersenData.
 </p>
 :::
 -->
@@ -395,6 +396,7 @@ Dotted lines reflect ages assessed cross-sectionally—even if some participants
 For instance, if a study recruited 5–10-year-old children and followed each child for 20 years, the study would have dotted lines from ages 5–10 and from ages 25–30.
 Studies shown entirely with dotted lines assessed their full age range cross-sectionally but still included longitudinal follow-up of participants.
 'MTSFGCLS' = Montreal Two Samples Four Generations Cross-sectional and Longitudinal Studies.
+The figure was created using data and code from @PetersenData.
 </p>
 :::
 -->
