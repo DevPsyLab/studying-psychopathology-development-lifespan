@@ -139,7 +139,7 @@ citation:
   #volume: INSERT
   #issue: INSERT
   #issued: YEAR
-  #doi: INSERT
+  doi: 10.5281/zenodo.25218677 #update when journal version is published
   url: https://devpsylab.github.io/studying-psychopathology-development-lifespan/
 ---
 

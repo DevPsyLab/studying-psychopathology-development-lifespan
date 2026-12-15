@@ -23,9 +23,9 @@ authors:
     email: megan-schumer@uiowa.edu
     affiliation: University of Iowa
     orcid: 'https://orcid.org/0009-0009-5488-6541'
-#identifiers:
-#  - type: doi
-#    value: 10.5281/zenodo.22967623
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25218677
 repository-code: 'https://github.com/DevPsyLab/studying-psychopathology-development-lifespan'
 url: 'https://devpsylab.github.io/studying-psychopathology-development-lifespan'
 abstract: >-
