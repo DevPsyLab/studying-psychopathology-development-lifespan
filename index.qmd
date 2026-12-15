@@ -75,7 +75,7 @@ author-note:
     #  preregistered: [LINK]."
     data-sharing: "The data and code for the present study are published online:
       <https://github.com/DevPsyLab/studying-psychopathology-development-lifespan>
-      (<https://osf.io/t3zf9>)."
+      (<https://doi.org/10.5281/zenodo.25218677)>)."
     related-report: ~
     conflict-of-interest: "We have no conflicts of interest to disclose."
     financial-support: "I.P. was funded by Grant HD098235 from the Eunice 
