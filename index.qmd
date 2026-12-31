@@ -978,7 +978,7 @@ De Los Reyes and colleagues characterize such tests of invariance across develop
 For a scholar to make such an assumption, they must again ignore decades of theory and research in developmental psychopathology." (p. 308).
 Moreover, removing noninvariant items is not recommended if the item retains construct validity [@Knight2010; @DeLosReyes2025].
 When the construct changes in manifestation, models with failed longitudinal factorial invariance can yield valid inferences.
-For instance, simulation work demonstrated that IRT linking approaches accurately captured changes in level on the latent factor even in the present of DIF and changing dimensionality [@Edwards2012].
+For instance, simulation work demonstrated that IRT linking approaches accurately captured changes in level on the latent factor even in the presence of DIF and changing dimensionality [@Edwards2012].
 
 There are multiple ways of handling noninvariance as described above, including alignment optimization, MNLFA, and IRT-based linking.
 In addition, another approach is to allow approximate factorial invariance.
