@@ -116,10 +116,10 @@ Sciences</institution>
 <corresp id="cor-1">isaac-t-petersen@uiowa.edu</corresp>
 </author-notes>
 
-<pub-date date-type="pub" publication-format="electronic" iso-8601-date="2026-12-15">
+<pub-date date-type="pub" publication-format="electronic" iso-8601-date="2026-12-31">
 <year>2026</year>
 <month>12</month>
-<day>15</day>
+<day>31</day>
 </pub-date>
 
 
@@ -2197,7 +2197,7 @@ academic and cognitive skills across lengthy developmental periods.</p>
     manifestation, models with failed longitudinal factorial invariance
     can yield valid inferences. For instance, simulation work
     demonstrated that IRT linking approaches accurately captured changes
-    in level on the latent factor even in the present of DIF and
+    in level on the latent factor even in the presence of DIF and
     changing dimensionality
     (<xref alt="Edwards and Wirth 2012" rid="ref-Edwards2012" ref-type="bibr">Edwards
     and Wirth 2012</xref>).</p>
